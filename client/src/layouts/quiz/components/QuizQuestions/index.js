@@ -20,10 +20,10 @@ import Card from "@mui/material/Card";
 import MDBox from "components/MDBox";
 import MDTypography from "components/MDTypography";
 
-// Billing page components
-import Bill from "layouts/Quiz/components/Bill";
+// Quiz components
+import QuizQuestion from "layouts/quiz/components/QuizQuestion";
 
-function BillingInformation() {
+function QuizQuestions() {
   return (
     <Card id="delete-account">
       <MDBox pt={3} px={2}>
@@ -33,19 +33,19 @@ function BillingInformation() {
       </MDBox>
       <MDBox pt={1} pb={2} px={2}>
         <MDBox component="ul" display="flex" flexDirection="column" p={0} m={0}>
-          <Bill
+          <QuizQuestion
             name="Which one of the following also known as Conditional Expression"
             company="A. Alternative to if-else"
             email="B. Switch statement"
             vat="C. If-then-else statement"
           />
-          <Bill
+          <QuizQuestion
             name="Which of the following is the correct way to declare a variable in Java?"
             company="A. int x = 10;"
             email="B. var int x = 10;"
             vat="C. x = 10 int;"
           />
-          <Bill
+          <QuizQuestion
             name="Which keyword is used to create a class in Java?"
             company="A. Object"
             email="B. Class"
@@ -58,4 +58,4 @@ function BillingInformation() {
   );
 }
 
-export default BillingInformation;
+export default QuizQuestions;

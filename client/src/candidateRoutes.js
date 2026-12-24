@@ -37,11 +37,11 @@ Coded by www.creative-tim.com
 
 // JobRecVR React layouts
 import Dashboard from "layouts/dashboard";
-import Dashboard2 from "layouts/dashboard copy";
-import CanDashbaord from "layouts/candidate dash";
+import RecruiterDashboard from "layouts/recruiter-dashboard";
+import CandidateDashboard from "layouts/candidate-dashboard";
 import Tables from "layouts/tables";
 import Billing from "layouts/billing";
-import Quiz from "layouts/Quiz";
+import Quiz from "layouts/quiz";
 import RTL from "layouts/rtl";
 import Notifications from "layouts/notifications";
 import Profile from "layouts/profile";
@@ -51,7 +51,7 @@ import SignUp from "layouts/authentication/sign-up";
 // @mui icons
 import Icon from "@mui/material/Icon";
 
-const newRoutes = [
+const candidateRoutes = [
   // {
   //   type: "collapse",
   //   name: "Dashboard",
@@ -66,7 +66,7 @@ const newRoutes = [
     key: "dashboard",
     icon: <Icon fontSize="small">dashboard 2</Icon>,
     route: "/dashboard",
-    component: <Dashboard2 />,
+    component: <RecruiterDashboard />,
   },
   {
     type: "collapse",
@@ -74,7 +74,7 @@ const newRoutes = [
     key: "can-dashboard",
     icon: <Icon fontSize="small">dashboard 2</Icon>,
     route: "/candidate-dashboard",
-    component: <CanDashbaord />,
+    component: <CandidateDashboard />,
   },
   {
     type: "collapse",
@@ -110,4 +110,4 @@ const newRoutes = [
   },
 ];
 
-export default newRoutes;
+export default candidateRoutes;

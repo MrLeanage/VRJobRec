@@ -29,7 +29,7 @@ import MDTypography from "components/MDTypography";
 import DataTable from "examples/Tables/DataTable";
 
 // Data
-import data from "layouts/candidate dash/components/Projects/data";
+import data from "layouts/candidate-dashboard/components/Projects/data";
 
 function Projects() {
   const { columns, rows } = data();

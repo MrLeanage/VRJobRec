@@ -32,10 +32,10 @@ import reportsBarChartData from "layouts/dashboard/data/reportsBarChartData";
 import reportsLineChartData from "layouts/dashboard/data/reportsLineChartData";
 
 // Dashboard components
-import Projects from "layouts/dashboard copy/components/Projects";
-import OrdersOverview from "layouts/dashboard copy/components/OrdersOverview";
+import Projects from "layouts/recruiter-dashboard/components/Projects";
+import OrdersOverview from "layouts/recruiter-dashboard/components/OrdersOverview";
 
-function Dashboard() {
+function RecruiterDashboard() {
   const { sales, tasks } = reportsLineChartData;
 
   return (
@@ -159,4 +159,4 @@ function Dashboard() {
   );
 }
 
-export default Dashboard;
+export default RecruiterDashboard;

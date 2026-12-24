@@ -28,7 +28,7 @@ import MDInput from "components/MDInput";
 // JobRecVR React context
 import { useMaterialUIController } from "context";
 
-function Bill({ name, company, email, vat, noGutter }) {
+function QuizQuestion({ name, company, email, vat, noGutter }) {
   const [controller] = useMaterialUIController();
   const { darkMode } = controller;
 
@@ -81,13 +81,13 @@ function Bill({ name, company, email, vat, noGutter }) {
   );
 }
 
-// Setting default values for the props of Bill
-Bill.defaultProps = {
+// Setting default values for the props of QuizQuestion
+QuizQuestion.defaultProps = {
   noGutter: false,
 };
 
-// Typechecking props for the Bill
-Bill.propTypes = {
+// Typechecking props for the QuizQuestion
+QuizQuestion.propTypes = {
   name: PropTypes.string.isRequired,
   company: PropTypes.string.isRequired,
   email: PropTypes.string.isRequired,
@@ -95,4 +95,4 @@ Bill.propTypes = {
   noGutter: PropTypes.bool,
 };
 
-export default Bill;
+export default QuizQuestion;

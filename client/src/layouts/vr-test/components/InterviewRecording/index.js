@@ -1,8 +1,8 @@
 import React, { useState, useRef } from "react";
 import Webcam from "react-webcam";
-import "./BillingInformation.css"; // Import the CSS file
+import "./InterviewRecording.css"; // Import the CSS file
 
-function BillingInformation() {
+function InterviewRecording() {
   const [isCameraOpen, setIsCameraOpen] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [recordedVideo, setRecordedVideo] = useState(null);
@@ -109,4 +109,4 @@ function BillingInformation() {
   );
 }
 
-export default BillingInformation;
+export default InterviewRecording;
