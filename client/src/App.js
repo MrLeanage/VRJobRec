@@ -28,7 +28,7 @@ import MDBox from "components/MDBox";
 
 // JobRecVR React example components
 import Sidenav from "examples/Sidenav";
-import CandidateSidenav from "examples/CandidateSideNav";
+import CandidateSidenav from "examples/CandidateSidenav";
 import Configurator from "examples/Configurator";
 
 // JobRecVR React themes
@@ -46,7 +46,7 @@ import createCache from "@emotion/cache";
 
 // JobRecVR React routes
 import routes from "routes";
-import newRoutes from "newRoute";
+import candidateRoutes from "candidateRoutes";
 
 // JobRecVR React contexts
 import { useMaterialUIController, setMiniSidenav, setOpenConfigurator } from "context";
@@ -194,7 +194,7 @@ export default function App() {
         <>
           <CandidateSidenav
             color={sidenavColor}
-            routes={newRoutes}
+            routes={candidateRoutes}
             onMouseEnter={handleOnMouseEnter}
             onMouseLeave={handleOnMouseLeave}
           />
@@ -205,7 +205,7 @@ export default function App() {
       {layout === "vr" && <Configurator />}
       <Routes>
         {getRoutes(routes)}
-        {getRoutes(newRoutes)}
+        {getRoutes(candidateRoutes)}
         <Route path="*" element={<Navigate to="/dashboard" />} />
       </Routes>
     </ThemeProvider>

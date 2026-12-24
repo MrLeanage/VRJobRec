@@ -37,12 +37,12 @@ Coded by www.creative-tim.com
 
 // JobRecVR React layouts
 import Dashboard from "layouts/dashboard";
-import Dashboard2 from "layouts/dashboard copy";
-import CanDashbaord from "layouts/candidate dash";
+import RecruiterDashboard from "layouts/recruiter-dashboard";
+import CandidateDashboard from "layouts/candidate-dashboard";
 import Tables from "layouts/tables";
 import Billing from "layouts/billing";
-import Quiz from "layouts/Quiz";
-import VrTest from "layouts/vrtest";
+import Quiz from "layouts/quiz";
+import VrTest from "layouts/vr-test";
 import RTL from "layouts/rtl";
 import Notifications from "layouts/notifications";
 import Profile from "layouts/profile";
@@ -67,7 +67,7 @@ const routes = [
     key: "dashboard",
     icon: <Icon fontSize="small">dashboard 2</Icon>,
     route: "/dashboard",
-    component: <Dashboard2 />,
+    component: <RecruiterDashboard />,
   },
   {
     type: "collapse",

@@ -1,6 +1,6 @@
 # VRJobRec — Digital Recruitment Assessment Prototype
 
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript) ![Material UI](https://img.shields.io/badge/Material_UI-5-007FFF?logo=mui) ![Firebase](https://img.shields.io/badge/Firebase-SDK-FFCA28?logo=firebase)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript) ![Material UI](https://img.shields.io/badge/Material_UI-5-007FFF?logo=mui) 
 
 ## Project purpose
 
@@ -33,14 +33,19 @@ flowchart TD
 | Path | Purpose |
 | --- | --- |
 | client/ | Main React application and package manifest |
-| client/src/routes.js | Dashboard navigation and routes |
-| client/src/layouts/Quiz/ | Sample quiz interface |
-| client/src/layouts/vrtest/ | Interview recording interface |
-| client/src/services/ | Additional service modules, including Teams and analysis placeholders |
+| client/src/routes.js | Recruiter navigation and routes |
+| client/src/candidateRoutes.js | Candidate navigation and routes |
+| client/src/layouts/recruiter-dashboard/ | Recruiter dashboard |
+| client/src/layouts/candidate-dashboard/ | Candidate dashboard |
+| client/src/layouts/quiz/ | Sample quiz interface and question components |
+| client/src/layouts/vr-test/ | Interview recording interface |
+| client/src/services/teams/ | Teams meeting helper |
+| client/src/services/video/ | Video recording helper |
+| client/src/services/analyze-body-language/ | Empty research placeholder |
 
 ## Technology and setup
 
-React 18.2, Material UI 5.12, React Router 6, react-webcam, browser MediaRecorder and Create React App scripts. Firebase SDK is declared as a dependency; an operational backend is not established by the inspected files.
+React 18.2, Material UI 5.12, React Router 6, react-webcam, browser MediaRecorder and Create React App scripts. This repository contains a frontend only. The Firebase SDK is declared as a dependency but is not imported by the application. There is no implemented backend server, database integration or server-side API.
 
 ```bash
 cd client
@@ -48,11 +53,21 @@ npm install
 npm start
 ```
 
-Other scripts: npm run build and npm test. Camera and microphone access require browser permission and a suitable secure context. The client source and supporting service modules are consolidated under a single lowercase client directory.
+Other scripts: npm run build and npm test. Camera and microphone access require browser permission and a suitable secure context. The client source and supporting service modules are consolidated under a single lowercase `client/` directory. Feature directories use lowercase kebab-case; React component directories use PascalCase. The existing browser routes (including `/quiz`, `/vrtest` and `/candidate-dashboard`) are unchanged.
+
+## Validation
+
+```bash
+cd client
+npm test -- --watchAll=false
+npm run build
+```
+
+The routing regression tests protect existing URLs and the renamed route and service modules.
 
 ## Limitations and responsible use
 
-No functioning VR simulation, automated body-language analysis, validated scoring or hiring decision engine was established from the inspected code. The body-language service is empty. Webcam recording and meeting-link opening are prototype interfaces, not proof of a production integration. Obtain informed consent for recordings, minimize retention and restrict access. Do not use appearance, body language or inferred traits to rank candidates. Build and runtime behavior were not tested.
+No functioning VR simulation, automated body-language analysis, validated scoring or hiring decision engine was established from the inspected code. The body-language service is empty. Webcam recording and meeting-link opening are prototype interfaces, not proof of a production integration. Obtain informed consent for recordings, minimize retention and restrict access. Do not use appearance, body language or inferred traits to rank candidates. The production build and four routing regression tests passed after the directory refactor. Interactive camera and microphone behavior still requires a manual browser smoke test.
 
 ## Attribution
 

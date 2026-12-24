@@ -22,9 +22,9 @@ import MDBox from "components/MDBox";
 // JobRecVR React examples
 import DashboardLayout from "examples/LayoutContainers/DashboardLayout";
 import DashboardNavbar from "examples/Navbars/DashboardNavbar";
-import BillingInformation from "layouts/vrtest/components/BillingInformation";
+import InterviewRecording from "layouts/vr-test/components/InterviewRecording";
 
-function Billing() {
+function VrTest() {
   return (
     <DashboardLayout>
       <DashboardNavbar absolute isMini />
@@ -32,7 +32,7 @@ function Billing() {
         <MDBox mb={3}>
           <Grid container spacing={3} ml={30}>
             <Grid item xs={12} md={7}>
-              <BillingInformation />
+              <InterviewRecording />
             </Grid>
           </Grid>
         </MDBox>
@@ -41,4 +41,4 @@ function Billing() {
   );
 }
 
-export default Billing;
+export default VrTest;
