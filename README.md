@@ -32,10 +32,10 @@ flowchart TD
 
 | Path | Purpose |
 | --- | --- |
-| Client/ | Main React application and package manifest |
-| Client/src/routes.js | Dashboard navigation and routes |
-| Client/src/layouts/Quiz/ | Sample quiz interface |
-| Client/src/layouts/vrtest/ | Interview recording interface |
+| client/ | Main React application and package manifest |
+| client/src/routes.js | Dashboard navigation and routes |
+| client/src/layouts/Quiz/ | Sample quiz interface |
+| client/src/layouts/vrtest/ | Interview recording interface |
 | client/src/services/ | Additional service modules, including Teams and analysis placeholders |
 
 ## Technology and setup
@@ -43,12 +43,12 @@ flowchart TD
 React 18.2, Material UI 5.12, React Router 6, react-webcam, browser MediaRecorder and Create React App scripts. Firebase SDK is declared as a dependency; an operational backend is not established by the inspected files.
 
 ```bash
-cd Client
+cd client
 npm install
 npm start
 ```
 
-Other scripts: npm run build and npm test. Camera and microphone access require browser permission and a suitable secure context. The repository contains both Client/ and client/ paths, which may collide on case-insensitive Windows filesystems; reconcile these paths and missing imports before attempting a build.
+Other scripts: npm run build and npm test. Camera and microphone access require browser permission and a suitable secure context. The client source and supporting service modules are consolidated under a single lowercase client directory.
 
 ## Limitations and responsible use
 
@@ -56,4 +56,4 @@ No functioning VR simulation, automated body-language analysis, validated scorin
 
 ## Attribution
 
-The interface uses Creative Tim Material Dashboard 2 React. See [Client/LICENSE.md](Client/LICENSE.md) and the original template documentation. Template logos are not presented as original VRJobRec branding.
+The interface uses Creative Tim Material Dashboard 2 React. See [client/LICENSE.md](client/LICENSE.md) and the original template documentation. Template logos are not presented as original VRJobRec branding.
